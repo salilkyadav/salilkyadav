@@ -47,6 +47,15 @@ I have more than 20 years of experience across governance, risk and audits, cybe
 
 Practical, anonymised templates, checklists and short guides. Nothing here is taken from an employer's internal documents.
 
+### Available templates
+
+- [ISO 27001 control checklist](templates/iso-27001-control-checklist.md)
+- [ISO 9001 process and audit checklist](templates/iso-9001-audit-checklist.md)
+- [Risk register](templates/risk-register.md)
+- [Audit tracker](templates/audit-tracker.md)
+- [Network and systems hardening checklist](templates/network-hardening-checklist.md)
+- [Business continuity and disaster recovery checklist](templates/business-continuity-checklist.md)
+
 ### Governance, risk, audit and quality
 - ISO 27001 control checklist and statement of applicability template
 - ISO 27002 control guidance notes
